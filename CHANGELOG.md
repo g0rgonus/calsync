@@ -6,6 +6,12 @@ All notable changes to calsync are recorded here, in the
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-28
+
+### Changed
+- The bundled Radicale image is `tomsquest/docker-radicale` 3.9.4.0, up from
+  3.9.0.0 (#22, #23, #24, #25).
+
 ## [1.4.0] - 2026-11-12
 
 ### Added
